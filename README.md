@@ -38,5 +38,6 @@ This project will help you learn about:
 
 ### Authors
 
-- [@mamdrame](https://learn.zone01dakar.sn/git/mamdrame)
 - [@abdouladieng](https://learn.zone01dakar.sn/git/abdouladieng)
+- [@mamdrame](https://learn.zone01dakar.sn/git/mamdrame)
+- [@moussfall](https://learn.zone01dakar.sn/git/moussfall)
