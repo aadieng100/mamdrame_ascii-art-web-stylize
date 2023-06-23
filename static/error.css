@@ -1,0 +1,48 @@
+/* Google Fonts - Poppins*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    margin-top: 150px;
+    min-height: 10vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#num{
+    color: #007bff;
+}
+
+.num {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.error{
+    text-align: center;
+    font-weight: 1000;
+    font-size: 1.5rem;
+}
+
+.button{
+    margin: 10px;
+    font-size: 30px;
+    text-align: center;
+}
+
+.button a {
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bolder;
+    color:  #007bff;
+    text-decoration: none;
+}

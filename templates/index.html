@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII ART WEB</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <div class="first">
+        <section class="container">
+            <header>A S C I I - A R T - W E B</header>
+            <form method="post" action="/ascii-art" class="form">
+                <div class="select-box">
+                    <h3>Select a banner</h3>
+                    <div class="option">
+                        <div class="select">
+                            <input id="shadow" type="radio" name="option" value="shadow">
+                            <label id="a" for="shadow">Shadow</label>
+                        </div>
+                        <div class="select">
+                            <input id="standard" type="radio" name="option" value="standard" checked>
+                            <label id="b" for="standard">Standard</label>
+                        </div>
+                        <div class="select">
+                            <input id="thinkertoy" type="radio" name="option" value="thinkertoy">
+                            <label id="c" for="thinkertoy">Thinkertoy</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-area">
+                    <textarea name="area" cols="30" rows="5" placeholder="write something..."></textarea>
+                </div>
+                <button>To Ascii</button>
+            </form>
+        </section>
+    </div>
+    <div id="second">
+        <pre class="output-text" contenteditable="false">{{.}}</pre>
+    </div>
+</body>
+</html>
